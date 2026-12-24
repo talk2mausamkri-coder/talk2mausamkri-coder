@@ -52,7 +52,7 @@ Tools: Microsoft Excel
 
 🤝 Let's Connect
 
-- 💼 LinkedIn: "Connect with me" (YOUR_LINKEDIN_PROFILE_URL)
+- 💼 LinkedIn: "Connect with me" https://www.linkedin.com/in/mausam-kumari-92170b411/
 - 💻 GitHub: "Explore my projects" (https://github.com/YOUR_GITHUB_USERNAME)
 
 ---
