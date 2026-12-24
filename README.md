@@ -53,8 +53,6 @@ Tools: Microsoft Excel
 🤝 Let's Connect
 
 - 💼 LinkedIn: "Connect with me" https://www.linkedin.com/in/mausam-kumari-92170b411/
-- 💻 GitHub: "Explore my projects" (https://github.com/YOUR_GITHUB_USERNAME)
-
----
+- 💻 GitHub: "Explore my projects" - 💻 GitHub: "Explore my projects" (https://github.com/talk2mausamkri-coder)
 
 ⭐ Learning, Growing, and Building My Career in Human Resources!
