@@ -1,76 +1,60 @@
+Hi, I'm Mausam Kumari! 👋
 
-# MAUSAM KUMARI
+MBA Student | HR & Talent Acquisition Enthusiast
 
-### MBA – Human Resources | Talent Acquisition | HR Operations | HR Analytics
+Welcome to my GitHub profile! I am an MBA student specializing in Human Resource Management, passionate about Recruitment, Talent Acquisition, HR Analytics, and Digital HR Practices.
 
-Welcome to my professional portfolio!
+I enjoy learning how technology and data can improve HR processes and create better workplace experiences.
 
-I am an MBA student specializing in Human Resources and Marketing, interested in Talent Acquisition, HR Operations, Recruitment Analytics and People Management.
+👩‍💼 About Me
 
-I enjoy combining HR knowledge with data analytics to understand recruitment processes and improve HR decision-making.
+- 🎓 MBA Student – HR Specialization
+- 💼 HR Internship Experience at YSK Atelier
+- 🎯 Interested in Recruitment & Talent Acquisition
+- 📊 Exploring HR Analytics and Excel
+- 💻 Learning Digital HR Practices
+- 🌱 Always ready to learn new skills and grow professionally.
 
-## PROFESSIONAL EXPERIENCE
+🛠️ Skills & Tools
 
-**HR Intern – YSK Atelier | 2026**
-
-- Supported recruitment and candidate screening.
-- Assisted with candidate sourcing through LinkedIn and Internshala.
-- Coordinated initial candidate communication and interviews.
-- Maintained recruitment tracking and candidate status updates.
-- Supported onboarding communication.
-
-## CORE SKILLS
-
-- Recruitment & Talent Acquisition
-- Resume Screening
+- Recruitment & Selection
+- Talent Acquisition
+- Candidate Screening
+- Interview Coordination
 - HR Operations
-- Candidate Coordination
-- HR Documentation
-- MS Excel
-- HR Analytics
-- SQL (Basic)
-- Power BI (Learning)
-- AI-Assisted HR Research
+- Microsoft Excel
+- Data Analysis – Beginner
+- Digital Recruitment
 
-## PROJECT PORTFOLIO
+📂 My Projects
 
-### 1. AI-Based Recruitment Intelligence Dashboard
-Status: In Progress
+1. HR Recruitment Intelligence Dashboard
 
-- Recruitment funnel analysis
-- Candidate source effectiveness
-- Interview tracking
-- Selection analysis
-- Recruitment reporting
+A practical HR Analytics project focused on understanding recruitment performance and hiring efficiency.
 
-### 2. Employee Attrition Analysis
-Status: Academic Project
+Key Areas:
 
-- Employee attrition analysis
-- Department-wise analysis
-- Work-life balance analysis
-- HR insights and recommendations
+- Candidate Tracking
+- Recruitment Performance
+- Hiring Efficiency
+- Recruitment Source Analysis
+- HR Data Analysis
 
-### 3. HR Payroll & Attendance System
-Status: Planned
+Tools: Microsoft Excel
 
-- Employee database
-- Attendance tracking
-- Salary calculations
-- Payroll documentation
+🎯 Career Interests
 
-## EDUCATION
+- HR Recruiter
+- Talent Acquisition Specialist
+- HR Analyst
+- Recruitment Coordinator
+- Digital HR Professional
 
-**Master of Business Administration**
-Human Resources & Marketing
+🤝 Let's Connect
 
-CIMAGE College, Patna
+- 💼 LinkedIn: "Connect with me" (YOUR_LINKEDIN_PROFILE_URL)
+- 💻 GitHub: "Explore my projects" (https://github.com/YOUR_GITHUB_USERNAME)
 
-2025–2027
+---
 
-## CONNECT WITH ME
-
-- LinkedIn: https://www.linkedin.com/in/mausam-kumari-92170b411/
-- Email: talk2mausamkri@gmail.com
-
-Open to entry-level opportunities in HR, Talent Acquisition and HR Operations.
+⭐ Learning, Growing, and Building My Career in Human Resources!
